@@ -44,6 +44,8 @@ a{color:#0B1F45}a:hover{color:#8A6D0B}
 .c18{margin:0;font-family:Montserrat,sans-serif;font-weight:800;font-size:26px;text-transform:uppercase}
 .c19{margin:14px 0 0}
 .c20{margin:0;font-family:Montserrat,sans-serif;font-weight:800;font-size:34px;text-transform:uppercase}
+.sched-row{border-bottom:1px solid #E0E0E0}
+.sched-date{color:#555555}
 .bio{cursor:default;outline:none}
 .bio-pop{max-height:0;overflow:hidden;transition:max-height .2s ease-out;font-size:13px;line-height:1.6;color:#555555}
 .bio-pop span{display:block}
@@ -54,10 +56,23 @@ a{color:#0B1F45}a:hover{color:#8A6D0B}
 .marquee:hover .marquee-track{animation-play-state:paused}
 @keyframes marquee-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+@media (prefers-color-scheme:dark){
+body>div.c21{background:#10141F !important;color:#E4E7EE !important}
+a{color:#E8C14D}
+a:hover{color:#C9A227}
+.c0,.c7{background:#232A3F;color:#E8C14D}
+.c2,.c10,.c6,.sched-date,.bio-pop{color:#9AA3B8}
+.c5,.sched-row{border-bottom-color:#2E3650}
+.bio-pop span:first-child{border-top-color:#2E3650}
+.c8{border-top-color:#C9A227}
+.c9{color:#E4E7EE}
+.c14{background:#171C2B}
+.c16{background:#1B2133}
+}
 </style>
 </head>
 <body>
-<div style="background: #FFFFFF; color: #1A1A1A; font-family: 'Open Sans', Arial, sans-serif; font-size: 17px; line-height: 1.6">
+<div class="c21" style="background: #FFFFFF; color: #1A1A1A; font-family: 'Open Sans', Arial, sans-serif; font-size: 17px; line-height: 1.6">
 
 <header style="background: #0B1F45">
 <nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 14px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
@@ -209,9 +224,9 @@ a{color:#0B1F45}a:hover{color:#8A6D0B}
 <h2 class="c20">Schedule</h2>
 <p style="margin: 12px auto 0; max-width: 640px">Dates to be announced.</p>
 <div style="margin: 36px auto 0; max-width: 720px; display: flex; flex-direction: column; gap: 14px; text-align: left">
-<div style="display: flex; justify-content: space-between; gap: 16px; border-bottom: 1px solid #E0E0E0; padding-bottom: 14px"><span style="font-family: Montserrat, sans-serif; font-weight: 700">Exec meeting</span><span style="color: #555555">Date TBD</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; border-bottom: 1px solid #E0E0E0; padding-bottom: 14px"><span style="font-family: Montserrat, sans-serif; font-weight: 700">Fluids tag up</span><span style="color: #555555">Date TBD</span></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; border-bottom: 1px solid #E0E0E0; padding-bottom: 14px"><span style="font-family: Montserrat, sans-serif; font-weight: 700">Jordan Q&amp;A</span><span style="color: #555555">Date TBD</span></div>
+<div class="sched-row" style="display: flex; justify-content: space-between; gap: 16px; padding-bottom: 14px"><span style="font-family: Montserrat, sans-serif; font-weight: 700">Exec meeting</span><span class="sched-date">Date TBD</span></div>
+<div class="sched-row" style="display: flex; justify-content: space-between; gap: 16px; padding-bottom: 14px"><span style="font-family: Montserrat, sans-serif; font-weight: 700">Fluids tag up</span><span class="sched-date">Date TBD</span></div>
+<div class="sched-row" style="display: flex; justify-content: space-between; gap: 16px; padding-bottom: 14px"><span style="font-family: Montserrat, sans-serif; font-weight: 700">Jordan Q&amp;A</span><span class="sched-date">Date TBD</span></div>
 </div>
 </section>
 
